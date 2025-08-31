@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Infrastructure\\Infrastructure.csproj": {}
+    "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Infrastructure\\Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\Domain.csproj": {
+    "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\Sohibjon\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Sohibjon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -59,21 +59,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.109/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Infrastructure\\Infrastructure.csproj": {
+    "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Infrastructure\\Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Infrastructure\\Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Infrastructure\\Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Sohibjon\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Infrastructure\\Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Sohibjon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -85,8 +85,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\Sohibjon\\Desktop\\ct-30.08\\Domain\\Domain.csproj"
+              "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\HP\\Desktop\\C# Course\\ht-31.08\\Domain\\Domain.csproj"
               }
             }
           }
@@ -101,7 +101,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -132,7 +132,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.109/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

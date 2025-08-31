@@ -10,9 +10,6 @@ public interface ICategoryService
     int CreateCategory(Category category);
     int UpdateCategory(Category category);
     int DeleteCategory(int id);
-    List<CategoryNameAndCoutnDto> categoryAndCount();
-    List<Category> ChangePriceByCategory(string category);
-    List<>
-
-    
+    List<GetCategoriesWithProductCountDto> GetCategoriesWithProductCount();
+    int ChangePriceByCategory(int categoryId);
 }

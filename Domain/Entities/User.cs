@@ -8,5 +8,5 @@ public class User
     public string FullName { get; set; }
     public string Email { get; set; }
     public string Phone { get; set; }
-    public DateTime DateCreated { get; set; }
+    public DateTime DateCreated { get; set; } = DateTime.Now;
 }

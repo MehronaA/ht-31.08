@@ -10,6 +10,6 @@ public interface IMarketService
     int CreateMarket(Market market);
     int UpdateMarket(Market market);
     int DeleteMarket(int id);
-    List<MarketQuantitySumDto> marketSum();
-    List<Market> MarketWithMinPrice();
+    List<GetMarketsTotalCostDto> GetMarketsTotalCost();
+    Market? GetMarketWithMinTotalCost();
 }

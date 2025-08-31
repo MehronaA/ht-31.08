@@ -15,7 +15,7 @@ public class CategoryService : ICategoryService
         using var connection = _context.GetConnection();
         connection.Open();
         var cmd = "select * from categories";
-        List<Category> categories = connection.Query<Category>(cmd).ToList();
+        var categories = connection.Query<Category>(cmd).ToList();
         return categories;
     }
     public int CreateCategory(Category category)
@@ -42,27 +42,25 @@ public class CategoryService : ICategoryService
         var result = connection.Execute(cmd, new { id });
         return result;
     }
-    public List<CategoryNameAndCoutnDto> categoryAndCount()
+    public List<GetCategoriesWithProductCountDto> GetCategoriesWithProductCount()
     {
         using var connection = _context.GetConnection();
         connection.Open();
         var cmd = @$"select c.name, count(p.id) from categories c 
-                    join products as p on p.categoryId=c.id
+                    join products p on p.categoryId=c.id
                     group by c.name";
-        List<CategoryNameAndCoutnDto> categoryCount = connection.Query<CategoryNameAndCoutnDto>(cmd).ToList();
+        var categoryCount = connection.Query<GetCategoriesWithProductCountDto>(cmd).ToList();
         return categoryCount;
     }
-    public List<Category> ChangePriceByCategory(string category)
+    public int ChangePriceByCategory(int categoryId)
     {
         using var connection = _context.GetConnection();
         connection.Open();
         var cmd = @"UPDATE products
                     SET price = price * 1.10
-                    WHERE categoryId = (
-                    select id from categories
-                    where name=@category)";
-        List<Category> priceChange = connection.Query<Category>(cmd, new { category }).ToList();
-        return priceChange;
+                    WHERE categoryId = @categoryId)";
+        var rowAffected = connection.Execute(cmd, new { categoryId });
+        return rowAffected;
     }
     
 
